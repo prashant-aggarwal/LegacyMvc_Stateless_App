@@ -1,0 +1,10 @@
+{
+  "LegacyMvc_Stateless_App": [
+    "Microsoft.AspNetCore.SystemWebAdapters",
+    "jQuery",
+    "jQuery.Validation",
+    "Modernizr",
+    "bootstrap",
+    "Microsoft.jQuery.Unobtrusive.Validation"
+  ]
+}
