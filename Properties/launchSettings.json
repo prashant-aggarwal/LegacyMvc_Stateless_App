@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "LegacyMvc_Stateless_App": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Production"
+      },
+      "applicationUrl": "https://localhost:50865;http://localhost:50866"
+    }
+  }
+}
