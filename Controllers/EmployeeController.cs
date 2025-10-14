@@ -1,6 +1,11 @@
-﻿using System.Web.Mvc;
 using AwsModernizationPoc.Models;
 using AwsModernizationPoc.Services;
+using Microsoft.AspNetCore.Mvc;
+
+using Microsoft.AspNetCore.Mvc.Rendering;
+
+using Microsoft.AspNetCore.Mvc.ModelBinding;
+
 
 namespace AwsModernizationPoc.Controllers
 {
