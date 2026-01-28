@@ -1,0 +1,47 @@
+@model AwsModernizationPoc.Models.Department
+@{
+    ViewBag.Title = "Create Department";
+}
+
+<h2>Create New Department</h2>
+
+@using (Html.BeginForm("Create", "Department", FormMethod.Post, new { @class = "needs-validation" }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="card">
+        <div class="card-body">
+            @Html.ValidationSummary(true, "", new { @class = "alert alert-danger" })
+
+            <div class="mb-3">
+                @Html.LabelFor(m => m.Name, new { @class = "form-label" })
+                @Html.TextBoxFor(m => m.Name, new { @class = "form-control", placeholder = "Enter department name" })
+                @Html.ValidationMessageFor(m => m.Name, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="mb-3">
+                @Html.LabelFor(m => m.Description, new { @class = "form-label" })
+                @Html.TextAreaFor(m => m.Description, 4, 0, new { @class = "form-control", placeholder = "Enter department description" })
+                @Html.ValidationMessageFor(m => m.Description, "", new { @class = "text-danger" })
+                <small class="form-text text-muted">Optional: Provide a brief description of the department.</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-3">
+        <button type="submit" class="btn btn-success">
+            <i class="bi bi-check-circle"></i> Create Department
+        </button>
+        <a href="@Url.Action("Index")" class="btn btn-secondary">
+            <i class="bi bi-x-circle"></i> Cancel
+        </a>
+    </div>
+}
+
+@section Scripts {
+    <script src="~/Scripts/jquery.validate.unobtrusive.min.js"></script>
+<script src="~/Scripts/jquery.validate.min.js"></script>
+<script src="~/Scripts/jquery.validate.unobtrusive.js"></script>
+<script src="~/Scripts/jquery.validate-vsdoc.js"></script>
+<script src="~/Scripts/jquery.validate.js"></script>
+}
